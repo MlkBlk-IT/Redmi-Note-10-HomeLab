@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/Redmi-Note-10-HomeLab/main/docs/mlkblk-banner-v2.svg" width="100%" alt="Redmi-Note-10-HomeLab — Malik Belkacemi · MLKBLK-IT" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/Redmi-Note-10-HomeLab/main/docs/mlkblk-banner-v5.svg" width="100%" alt="Redmi-Note-10-HomeLab — Malik Belkacemi · MLKBLK-IT" /></p>
 
 <img src="https://img.shields.io/badge/Linux%20kernel-4285f4?style=for-the-badge&logo=linux&logoColor=4285f4&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/eBPF-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/network%20namespaces-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/OpenVPN-4285f4?style=for-the-badge&labelColor=0b1f4d" />
 
@@ -28,6 +28,17 @@
 | **Goal** | Turn a Xiaomi Redmi Note 10 5G (**camellia**) into a Linux server. |
 | **Stack** | Linux kernel · network namespaces · eBPF · zram · OpenVPN exit node |
 | **Type** | A documented lab — phases, a reproduced WinNAT/ICS bug, and what it demonstrates |
+
+## What's new — 2026-11-28 — Repository hygiene & unified visuals
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🔐 security | Full-history secret scan | gitleaks 8.30.1 · all branches · 0 findings |
+| 🧹 privacy | Git history sanitised: author identity → GitHub noreply; local network details redacted | verified on a fresh clone: 0 occurrences |
+| 🛡️ hardening | GitHub secret scanning + push protection enabled | repository settings |
+| 🧹 privacy | A public IP address was redacted in `Addendum_02_Routage_Kernel_Namespaces.md` (and its history) | verified: 0 occurrences |
+| 🎨 visuals | Unified MLKBLK banner v5 (same design system as the profile) | `docs/mlkblk-banner-v5.svg` |
+| ⚠️ note | Commit SHAs changed with the history rewrite — re-clone, or `git fetch && git reset --hard origin/<branch>` | — |
 
 ## Objective
 
