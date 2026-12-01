@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/Redmi-Note-10-HomeLab/main/docs/mlkblk-banner-v5.svg" width="100%" alt="Redmi-Note-10-HomeLab — Malik Belkacemi · MLKBLK-IT" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" /></p>
 
 <img src="https://img.shields.io/badge/Linux%20kernel-4285f4?style=for-the-badge&logo=linux&logoColor=4285f4&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/eBPF-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/network%20namespaces-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/OpenVPN-4285f4?style=for-the-badge&labelColor=0b1f4d" />
 
