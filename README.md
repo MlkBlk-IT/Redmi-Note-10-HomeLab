@@ -2,22 +2,17 @@
 
 <div align="center">
 
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v8.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" /></p>
 
 <img src="https://img.shields.io/badge/Linux%20kernel-4285f4?style=for-the-badge&logo=linux&logoColor=4285f4&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/eBPF-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/network%20namespaces-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/OpenVPN-4285f4?style=for-the-badge&labelColor=0b1f4d" />
-<a href="https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/Redmi-Note-10-HomeLab/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e" alt="Downloads" /></a>
-<a href="https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-Redmi-Note-10-HomeLab&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
+<a href="https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/Redmi-Note-10-HomeLab/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=34a853" alt="Downloads" /></a>
+<a href="https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-Redmi-Note-10-HomeLab&style=for-the-badge&color=4285f4&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
 
 </div>
 
-> **Part of the [MLKBLK-IT ecosystem](https://github.com/MlkBlk-IT)** — local-first AI infrastructure,
-> CPU-only, documented honestly.
+> **Part of the [MLKBLK-IT ecosystem](https://github.com/MlkBlk-IT)** — local-first AI infrastructure, native apps & security, CPU-only, `$0` budget, runtime-verified.
 >
-> **Stack:** [IcyLoom](https://github.com/MlkBlk-IT/icy-loom) (MCP tool gateway) ·
-> [Osiris](https://github.com/MlkBlk-IT/osiris) (context engine) ·
-> [KYRX](https://github.com/MlkBlk-IT/kyrx) (agent-fleet coordination) ·
-> [IcyCache](https://github.com/MlkBlk-IT/icycache) (LLM gateway + cache) ·
-> [Loom](https://github.com/MlkBlk-IT/mcp-loom-mcp) (portable context server)
+> **Ecosystem:** [ACT-AI](https://github.com/MlkBlk-IT/ACT-AI) · [Aurora](https://github.com/MlkBlk-IT/aurora-android) · [Smart RAM Booster](https://github.com/MlkBlk-IT/smart-ram-booster) · [Hermes](https://github.com/MlkBlk-IT/hermes-environment) · [KYRX](https://github.com/MlkBlk-IT/kyrx) · [IcyLoom](https://github.com/MlkBlk-IT/icy-loom) · [Osiris](https://github.com/MlkBlk-IT/osiris) · [IcyCache](https://github.com/MlkBlk-IT/icycache)
 
 
 > Turning an Android smartphone (Xiaomi Redmi Note 10 5G / camellia) into a Linux server
@@ -129,3 +124,7 @@ Project: August 13–16, 2026
 <sub>Original project and documentation by <strong>Malik Belkacemi · MLKBLK-IT</strong> · © 2026</sub>
 
 </div>
+
+---
+
+<sub>Designed & orchestrated by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))** — IT student & hybrid AI systems/product builder in Montréal (CPU-only, `$0` budget, AI-assisted & runtime-verified).</sub>
