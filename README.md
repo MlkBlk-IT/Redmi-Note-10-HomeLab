@@ -5,6 +5,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" /></p>
 
 <img src="https://img.shields.io/badge/Linux%20kernel-4285f4?style=for-the-badge&logo=linux&logoColor=4285f4&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/eBPF-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/network%20namespaces-ea4335?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/OpenVPN-4285f4?style=for-the-badge&labelColor=0b1f4d" />
+<a href="https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/Redmi-Note-10-HomeLab/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e" alt="Downloads" /></a>
+<a href="https://github.com/MlkBlk-IT/Redmi-Note-10-HomeLab"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-Redmi-Note-10-HomeLab&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
 
 </div>
 
